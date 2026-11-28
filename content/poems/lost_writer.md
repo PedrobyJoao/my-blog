@@ -4,6 +4,7 @@ date = 2025-10-01T05:09:59-03:00
 draft = false
 +++
 
+{{< poem >}}
 Wondering with no directions  
 Beautiful water-rock battle  
 Or better, love
@@ -52,3 +53,4 @@ Therefore I also need
 
 What the fuck is that poem, she asks  
 "Baby, I'm as lost as you"
+{{< / poem >}}

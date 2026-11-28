@@ -4,6 +4,7 @@ date = 2026-02-18T04:23:32-03:00
 draft = false
 +++
 
+{{< poem >}}
 Holy, I am the universe.  
 We are the universe.  
 We are all one.
@@ -20,3 +21,4 @@ or religion.
 We are **physically** one.  
 One.  
 1\.
+{{< / poem >}}

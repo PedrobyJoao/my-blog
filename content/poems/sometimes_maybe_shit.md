@@ -4,6 +4,7 @@ date = 2026-05-23T07:05:47-03:00
 draft = false
 +++
 
+{{< poem >}}
 It's always a pleasure to feel your warmth  
 Your taste of green nature,  
 Organic matter, and roots
@@ -60,3 +61,4 @@ I leave then now
 To exist without the ink  
 To drink the rest  
 Of my already cold mountain tea.
+{{< / poem >}}

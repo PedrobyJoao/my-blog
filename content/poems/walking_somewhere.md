@@ -4,6 +4,7 @@ date = 2025-12-21T06:26:00-03:00
 draft = false
 +++
 
+{{< poem >}}
 Walking through somewhere  
 Not confused  
 Through dharma my mind flourishes  
@@ -22,3 +23,4 @@ It calls them and me to enjoy its warmth
 Hey mamma star, I'm going  
 I'll just fulfill my belly with stardust  
 With energy I'll be flowing
+{{< / poem >}}

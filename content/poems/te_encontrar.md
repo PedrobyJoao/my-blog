@@ -4,6 +4,7 @@ date = 2026-11-28T16:23:59+07:00
 draft = false
 +++
 
+{{< poem >}}
 Onde está você?  
 Quando vamos comemorar?  
 Quando vamos dizer "oi"?  
@@ -63,3 +64,4 @@ Nessa natureza perdida
 
 Te pergunto, então:  
 Quando vamos nos encontrar?
+{{< / poem >}}

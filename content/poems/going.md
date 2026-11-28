@@ -4,6 +4,7 @@ date = 2026-05-18T06:56:48-03:00
 draft = false
 +++
 
+{{< poem >}}
 A writing with no direction  
 I paint  
 But nothing special I want to draw  
@@ -61,3 +62,4 @@ The trees, the animals, the bee..
 
 And the same  
 It goes to
+{{< / poem >}}

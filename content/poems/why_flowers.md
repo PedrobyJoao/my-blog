@@ -4,6 +4,7 @@ date = 2025-12-11T06:08:08-03:00
 draft = false
 +++
 
+{{< poem >}}
 Flowers, why flowers?  
 Why not trees  
 But sometimes, we talk about trees
@@ -20,3 +21,4 @@ Calm, slowly moving out
 Oh brain, I know you like it  
 Oh brain, thanks for this  
 Oh brain, oh Brian!
+{{< / poem >}}

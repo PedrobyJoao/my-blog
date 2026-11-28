@@ -4,6 +4,7 @@ date = 2025-11-11T05:25:18-03:00
 draft = false
 +++
 
+{{< poem >}}
 Lightly  
 Feel sorrow,  
 Be sad about your friends,  
@@ -29,3 +30,4 @@ Because one day, for certain
 Lightly, your consciousness will turn off
 
 So feel now, lightly.
+{{< / poem >}}

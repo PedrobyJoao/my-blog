@@ -4,6 +4,7 @@ date = 2026-06-09T07:16:09-03:00
 draft = false
 +++
 
+{{< poem >}}
 How would be a writing  
 Written by different times  
 Inked by different primates breathing  
@@ -60,3 +61,4 @@ Be
 Feel  
 Exist  
 Contemplate the magical dance.
+{{< / poem >}}

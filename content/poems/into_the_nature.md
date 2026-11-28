@@ -4,6 +4,7 @@ date = 2026-04-12T06:41:16-03:00
 draft = false
 +++
 
+{{< poem >}}
 Into the nature  
 Between the rocks  
 A river
@@ -32,3 +33,4 @@ What, how and when?
 Again, no more questions  
 Look, listen to the music  
 To the birds
+{{< / poem >}}

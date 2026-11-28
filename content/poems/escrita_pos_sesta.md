@@ -4,6 +4,7 @@ date = 2025-12-11T05:58:16-03:00
 draft = false
 +++
 
+{{< poem >}}
 O sono acorda sonhando  
 Tonto, eu ando e faço  
 Faço, lavo, tentando  
@@ -24,3 +25,4 @@ Som, para pum e pau
 Toco meu som  
 Eu era ruim, ainda falta know-how  
 Mas já tá bonitinho que nem meu sonho
+{{< / poem >}}

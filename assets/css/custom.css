@@ -6,6 +6,26 @@ code {
 }
 
 .poem {
-  font-size: clamp(0.7rem, 3.1vw, 1rem);
+  font-size: clamp(0.7rem, 3.2vw, 1.1rem);
   line-height: 1.6;
+}
+
+@media (prefers-color-scheme: light) {
+  .auto .img-dark {
+    display: none !important;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .auto {
+    --content-primary: rgb(218, 218, 218);
+    --content-secondary: rgb(140, 140, 140);
+    --background: rgb(20, 20, 20);
+    --code-background: rgb(30, 30, 30);
+    --code-border: rgb(50, 50, 50);
+  }
+
+  .auto .img-light {
+    display: none !important;
+  }
 }

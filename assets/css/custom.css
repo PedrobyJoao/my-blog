@@ -10,6 +10,12 @@ code {
   line-height: 1.6;
 }
 
+@media (max-width: 640px) {
+  body {
+    font-size: 16px;
+  }
+}
+
 @media (prefers-color-scheme: light) {
   .auto .img-dark {
     display: none !important;

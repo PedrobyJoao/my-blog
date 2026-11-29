@@ -5,9 +5,11 @@ I'm just a simple ape.
 ### TODOs
 
 - [x] dont breakline on poems
-- [ ] remove any trace of js
+- [x] remove any trace of js
+- [ ] decrease general title fonts
 - [ ] backup of my blog posts (centralized)
-- [ ] backup of content on Arweave (or other _permanent_ DSN)
+- [ ] backup/host blog (or just the content) on Arweave (or other
+      _permanent_ DSN)
 - [ ] self hosted web server
 - [ ] funny 404 (ape)
 - [ ] Psychedelic/Apes background alternative

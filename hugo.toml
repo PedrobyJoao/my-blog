@@ -11,7 +11,7 @@ theme = 'typo'
   description = "A Reality Blog"
 
   # Appearance settings
-  theme = 'auto'
+  theme = 'light'
   colorPalette = 'default'
   hideHeader = false
 

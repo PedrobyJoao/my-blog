@@ -16,6 +16,25 @@ code {
   }
 }
 
+html {
+  background:
+    linear-gradient(
+      rgba(255, 220, 225, 0.9),
+      rgba(255, 220, 225, 0.9)
+    ),
+    url("/background.png") repeat;
+  background-size: 80px 80px;
+  image-rendering: pixelated;
+}
+
+body {
+  --content-secondary: #666;
+  background: rgba(255, 220, 225, 0.65);
+  min-height: 100vh;
+  box-shadow: 0 0 30px rgba(100, 35, 45, 0.1);
+  image-rendering: auto;
+}
+
 @media (prefers-color-scheme: light) {
   .auto .img-dark {
     display: none !important;

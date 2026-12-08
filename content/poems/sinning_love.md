@@ -606,3 +606,31 @@ amazing experience and you helped me to become who I am today. But
 although I care about you, **I am not in love**. And I don't want to
 give you hope in a future that won't come. I think it could be
 beneficial to cut the communication with me.
+
+--
+
+<h1 align="center">Miss you baby smell: playlist</h1>
+
+If you've come until the end, you might be interested in a playlist
+that I've made for these poems:
+
+Check it out in
+[Spotify](https://open.spotify.com/playlist/7hMAUW1qafzVthlxFNKur9)
+
+OR, songs:
+
+- Eu, Mari Froes
+- The Night We Met, Lord Huron
+- We Are The People, Empire of The Sun
+- O Destino Nao Quis, Maneva
+- The World We Knew, Frank Sinatra
+- Beanie, Chezile
+- Stereo Love, Edward Maya & Vika Jigulina
+- Xote da Alegria, Falamansa
+- Flor de Tangerina, Alceu Valenca
+- Amado, Vanessa da Mata
+- La Vie en rose, Edith Piaf
+- Flor e o Beija-Flor, Henrique e Juliano
+- Outra Vida, Armandinho
+- Harvest Moon, Neil Young
+- You Don't Love Me, Dawn Penn
